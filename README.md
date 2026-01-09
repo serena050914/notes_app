@@ -1,2 +1,11 @@
-# notes_app
-notes_app practice
+# 🚀 notes_app mini project
+
+## 주요기능
+
+- note create 버튼 클릭 시, 새 노트 생성.
+- 휴지통 이미지 클릭 시, 노트 삭제.
+
+## 부가기능
+
+- 브라우저 로컬 저장소에 자동 저장.
+- 엔터키 기능을 줄바꿈으로 고정.
