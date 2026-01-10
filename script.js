@@ -16,9 +16,10 @@ createBtn.addEventListener("click", () => {
     let inputBox = document.createElement("p");
     let img = document.createElement("img");
 
-    inputBox.className = "input-box";
+    inputBox.className = "input-box relative w-full max-w-[500px] min-h-[150px] bg-white text-[#333] p-5 my-5 outline-none rounded-md";
     inputBox.setAttribute("contenteditable", "true");
     img.src = "images/delete.png";
+    img.className = "w-[25px] absolute bottom-[15px] right-[15px] cursor-pointer"
 
     notesContainer.appendChild(inputBox).appendChild(img);
 });
